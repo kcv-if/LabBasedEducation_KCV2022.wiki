@@ -6,10 +6,10 @@
 
 * [Dasar Python](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/Dasar-Python)
 * [Python Libraries](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/Python-Libraries)
+* [Intro to ML](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/Intro-to-ML)
 
 ## Minggu 2
 
-* [Intro to ML](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/Intro-to-ML)
 * [Supervised Learning](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/Supervised-Learning)
 * [Unsupervised Learning](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/Unsupervised-Learning)
 
