@@ -3,3 +3,4 @@
 
 ## Untuk implementasinya lebih seru kalau sendiri nggak sih
 *Be a curious person, if you really into it ;)*
+JK : [Link Contoh Supervised Learning](https://colab.research.google.com/github/hansenidden18/comparing-classification-models/blob/main/Notebook/Loan%20or%20not%20Loan.ipynb)
